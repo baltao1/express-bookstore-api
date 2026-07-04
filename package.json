@@ -1,0 +1,29 @@
+{
+  "name": "express-bookstore-api",
+  "version": "1.0.0",
+  "description": "A lean REST API built with Express, tested end-to-end with Jest + Supertest. Demonstrates integration testing, boundary/negative test design, and coverage gating.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "jest --runInBand",
+    "test:coverage": "jest --coverage --runInBand"
+  },
+  "keywords": [
+    "sdet",
+    "api-testing",
+    "express",
+    "jest",
+    "supertest",
+    "integration-testing"
+  ],
+  "author": "Akash Chauhan",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
